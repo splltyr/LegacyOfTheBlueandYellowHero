@@ -14964,7 +14964,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 541672284723561757, guid: 8de62149551bb034b8a1be66e006dd6d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.31
+      value: -1.69
       objectReference: {fileID: 0}
     - target: {fileID: 541672284723561757, guid: 8de62149551bb034b8a1be66e006dd6d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15019,8 +15019,16 @@ PrefabInstance:
       value: 1.8851554
       objectReference: {fileID: 0}
     - target: {fileID: 8515903639801337160, guid: 8de62149551bb034b8a1be66e006dd6d, type: 3}
+      propertyPath: m_Size.y
+      value: 2.2093568
+      objectReference: {fileID: 0}
+    - target: {fileID: 8515903639801337160, guid: 8de62149551bb034b8a1be66e006dd6d, type: 3}
       propertyPath: m_Offset.x
       value: 0.00000023841858
+      objectReference: {fileID: 0}
+    - target: {fileID: 8515903639801337160, guid: 8de62149551bb034b8a1be66e006dd6d, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.06699914
       objectReference: {fileID: 0}
     - target: {fileID: 8515903639801337160, guid: 8de62149551bb034b8a1be66e006dd6d, type: 3}
       propertyPath: m_SpriteTilingProperty.border.w
